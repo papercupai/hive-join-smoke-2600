@@ -1,0 +1,1 @@
+# hive-join-smoke-2600
